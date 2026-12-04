@@ -25,7 +25,7 @@
           [class.nameLeft]="nameLeft"
           >{{ dataModel.teams()[0].teamName }}</span
         >
-        <span class="shrink-0 text-[2rem] text-[#D9CD8F] uppercase" [class.sideLeft]="sideLeft">{{
+        <span class="shrink-0 text-[2rem] text-[#FFB300] uppercase" [class.sideLeft]="sideLeft">{{
           dataModel.teams()[0].isAttacking ? "ATK" : "DEF"
         }}</span>
       </div>
@@ -35,7 +35,7 @@
     </div>
     <div class="flex min-w-0 items-center justify-end gap-6">
       <div #teamNameContainer class="flex h-full w-158 min-w-0 flex-row items-center gap-2">
-        <span class="shrink-0 text-[2rem] text-[#D9CD8F] uppercase" [class.sideRight]="sideRight">{{
+        <span class="shrink-0 text-[2rem] text-[#FFB300] uppercase" [class.sideRight]="sideRight">{{
           dataModel.teams()[1].isAttacking ? "ATK" : "DEF"
         }}</span>
         <span
@@ -108,7 +108,7 @@
         class="absolute bottom-4 left-1/2 h-6 -translate-x-1/2"
         src="{{ dataModel.match().tools.tournamentInfo.logoUrl }}"
       />
-      <div class="absolute inset-0 bg-[#BA4141]" [class.mapCover]="mapCover"></div>
+      <div class="absolute inset-0 bg-[#0C15AE]" [class.mapCover]="mapCover"></div>
     </div>
     <div class="flex h-full min-w-0 flex-row items-start justify-start gap-4 pt-3">
       @for (player of dataModel.teams()[1].players; track $index) {

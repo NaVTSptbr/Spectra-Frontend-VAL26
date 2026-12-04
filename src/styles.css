@@ -97,24 +97,24 @@
   );
   --color-timer: #0f1923;
   --color-background: #0f1923cc;
-  --color-credits-negative: #eadeae;
+  --color-credits-negative: #FFB300;
 
-  --color-defender-primary: #21fec5;
-  --color-defender-secondary: #61eab6;
-  --color-defender-healthbarAccent: #0f3f32;
-  --color-defender-shield: #61eab6;
-  --color-defender-scoreboard: #1ffec1;
-  --color-defender-roundReasons: #0b100f;
+  --color-defender-primary: #3B46F2;
+  --color-defender-secondary: #5D67FF;
+  --color-defender-healthbarAccent: #11174D;
+  --color-defender-shield: #5D67FF;
+  --color-defender-scoreboard: #3B46F2;
+  --color-defender-roundReasons: #0A0D24;
 
-  --color-attacker-primary: #fd4756;
-  --color-attacker-secondary: #ff4557;
-  --color-attacker-healthbarAccent: #3c0d11;
-  --color-attacker-shield: #ff838f;
-  --color-attacker-scoreboard: #ff1e31;
-  --color-attacker-roundReasons: #1d1414;
+  --color-attacker-primary: #FFB300;
+  --color-attacker-secondary: #FFB300;
+  --color-attacker-healthbarAccent: #3D2B00;
+  --color-attacker-shield: #FFC233;
+  --color-attacker-scoreboard: #FFB300;
+  --color-attacker-roundReasons: #1F1808;
 
-  --color-postmatch-primary: #ae2a2a;
-  --color-postmatch-secondary: #ffd075;
+  --color-postmatch-primary: #3B46F2;
+  --color-postmatch-secondary: #FFB300;
 }
 
 /* Latin glyphs keep the brand fonts; CJK glyphs fall through to the Noto Sans variant for the active language */
@@ -264,11 +264,11 @@ body {
   --dark: #000000;
   --less-dark: #0f0f0f;
   --chat-msg: #dbdee1;
-  --cerise: #e52e5e;
+  --cerise: #3B46F2;
   --slate: #262626;
-  --blue-dodger: #24affe;
-  --tile-dark: #ffc700;
-  --tile-light: #fffbd3;
+  --blue-dodger: #3B46F2;
+  --tile-dark: #FFB300;
+  --tile-light: #FFB300;
   --grunge-slate: #262626;
 }
 
