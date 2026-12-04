@@ -2,11 +2,11 @@
   <div class="flex h-full w-max flex-row">
     @for (map of selectedMaps; track mapCardAnimationRun + '-' + $index; let isLast = $last) {
     <div
-      class="animate-mapban-card-in flex h-62.5 w-52.5 shrink-0 flex-col bg-[#171717]"
+      class="animate-mapban-card-in flex h-62.5 w-52.5 shrink-0 flex-col bg-[#FFFFFF]"
       [style.animation-delay.ms]="$index * 110"
     >
       <div
-        class="font-replica h-16.5 w-full bg-white/80 text-center text-lg text-[#263156] uppercase"
+        class="font-replica h-16.5 w-full bg-es-destaque text-center text-lg text-es-sobre uppercase"
       >
         <div class="flex h-full flex-col items-center justify-center">
           @if(isLast) {

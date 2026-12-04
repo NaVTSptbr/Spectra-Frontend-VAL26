@@ -22,7 +22,7 @@ import { Vibrant } from "node-vibrant/browser";
 import type { IPlayercamsListenIn } from "../../services/Types";
 import { ListenInIframeComponent } from "../../components/listen-in-iframe/listen-in-iframe.component";
 
-const DEFAULT_COLOR = "#000000";
+const DEFAULT_COLOR = "#FFFFFF";
 const SPEAKING_THRESHOLD = 10;
 // loudness updates arrive every ~100ms, hold the indicator to avoid flicker
 const SPEAKING_HOLD_MS = 400;

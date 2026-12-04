@@ -129,7 +129,7 @@ export class UltimateComponent implements AfterViewInit, OnChanges, DoCheck, OnD
     dash.setAttribute("d", pathData);
 
     // Use white for all collected dashes
-    dash.setAttribute("stroke", collected ? "#fff" : "rgba(163, 163, 163, 0.5)");
+    dash.setAttribute("stroke", collected ? "#05060F" : "rgba(5, 6, 15, 0.5)");
     dash.setAttribute("stroke-width", "3");
     dash.setAttribute("fill", "none");
     dash.setAttribute("stroke-linecap", "butt");

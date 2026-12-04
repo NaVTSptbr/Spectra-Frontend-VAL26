@@ -1,5 +1,5 @@
 <div
-  class="relative h-full w-full overflow-hidden rounded-[5px] border-1 border-gray-500 bg-[#151515] [contain:layout_style_paint]"
+  class="relative h-full w-full overflow-hidden rounded-[5px] border-1 border-es-linha bg-[#FFFFFF] [contain:layout_style_paint]"
   [class.reveal]="reveal()"
 >
   <img
@@ -13,7 +13,7 @@
     src="assets/roles/{{ getAgentRole(agent()) }}.webp"
   />
   <div
-    class="absolute bottom-0 left-1/2 h-6/10 w-full -translate-x-1/2 bg-gradient-to-t from-[#0D131D] to-transparent"
+    class="absolute bottom-0 left-1/2 h-6/10 w-full -translate-x-1/2 bg-gradient-to-t from-[#FFFFFF] to-transparent"
   ></div>
   <div
     class="edge-fade-overlay absolute inset-0 rounded-[5px] opacity-0"
@@ -45,12 +45,12 @@
     [class.text-right]="down()"
   >
     <span
-      class="text-lg leading-none [overflow-wrap:anywhere] whitespace-normal text-[#D9CD8F] uppercase"
+      class="text-lg leading-none [overflow-wrap:anywhere] whitespace-normal text-es-destaque uppercase"
       >{{ playerName() }}</span
     >
     <span
       class="text-[1.0625rem] leading-none whitespace-normal uppercase"
-      [class]="locked() ? 'text-white' : 'text-gray-400'"
+      [class]="locked() ? 'text-es-texto' : 'text-es-texto2'"
       >{{ getAgentName(agent()) }}</span
     >
   </div>

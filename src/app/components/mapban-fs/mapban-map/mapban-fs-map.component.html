@@ -4,13 +4,13 @@
       [src]="'assets/maps/wide/' + displayMapName + '.webp'"
       class="animate-map-in h-full w-full object-cover"
     />
-    <div class="absolute inset-0 bg-black/25"></div>
+    <div class="absolute inset-0 bg-es-placa/25"></div>
     <div
-      class="absolute inset-0 flex flex-col items-center justify-center text-center text-white"
+      class="absolute inset-0 flex flex-col items-center justify-center text-center text-es-texto"
       [class.animate-past-map]="hasScore"
     >
       @if (hasScore) {
-        <div class="absolute inset-0 z-0 bg-black/70"></div>
+        <div class="absolute inset-0 z-0 bg-es-placa/70"></div>
         <div class="relative z-10 flex flex-col items-center gap-10">
           <p class="font-replica text-3xl uppercase">WINNER</p>
           @if (winnerIndex !== undefined) {
@@ -24,7 +24,7 @@
     </div>
   </div>
   <div
-    class="flex h-30.5 flex-col justify-center gap-1.25 text-white"
+    class="flex h-30.5 flex-col justify-center gap-1.25 text-es-texto"
     [style.margin-left]="detailsMarginLeft"
   >
     <div class="flex flex-row items-center gap-12">
@@ -34,7 +34,7 @@
         >{{ defTeamTricode }}</span
       >
     </div>
-    <div class="h-0.25 w-9/10 bg-white"></div>
+    <div class="h-0.25 w-9/10 bg-es-texto"></div>
     <div class="flex flex-row items-center gap-6">
       <span class="font-replica animate-text-in-1 text-2xl">PICKS</span>
       @if (pickedBy !== undefined) {

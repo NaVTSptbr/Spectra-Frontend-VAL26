@@ -28,10 +28,10 @@
 @keyframes moveLeftTeamName {
   0% {
     transform: translateX(60%);
-    color: white;
+    color: #05060F;
   }
   32.4% {
-    color: #ba4141;
+    color: #0C15AE;
   }
   100% {
     transform: translateX(0);
@@ -41,10 +41,10 @@
 @keyframes moveRightTeamName {
   0% {
     transform: translateX(-60%);
-    color: white;
+    color: #05060F;
   }
   32.4% {
-    color: #ba4141;
+    color: #0C15AE;
   }
   100% {
     transform: translateX(0);

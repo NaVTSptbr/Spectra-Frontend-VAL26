@@ -7,13 +7,13 @@ export class Config {
   mapbanEndpoint = "https://mapban-socket.valospectra.com";
   // mapbanEndpoint = "http://localhost:11201";
 
-  attackerColorPrimary = "#fd4756";
-  attackerColorSecondary = "#ff4557";
-  attackerColorShieldCurrency = "#ff838f";
+  attackerColorPrimary = "#FFB300"; // Amarelo ES
+  attackerColorSecondary = "#FFC233";
+  attackerColorShieldCurrency = "#E6A100";
 
-  defenderColorPrimary = "#21fec5";
-  defenderColorSecondary = "#61eab6";
-  defenderColorShieldCurrency = "#61eab6";
+  defenderColorPrimary = "#0C15AE"; // Azul ES
+  defenderColorSecondary = "#2A34D0";
+  defenderColorShieldCurrency = "#0C15AE";
 
   statsEndpoint = "https://stats.valospectra.com";
   // statsEndpoint = "http://localhost:31000";

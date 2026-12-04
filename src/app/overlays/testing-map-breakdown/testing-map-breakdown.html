@@ -2,26 +2,26 @@
 <div class="flex h-screen w-screen flex-row">
   <!-- Left Team -->
   <div
-    class="my-4.5 ml-10 h-55 w-185 rounded-tl-lg bg-black/90 backdrop-blur-2xl backdrop-brightness-30"
+    class="my-4.5 ml-10 h-55 w-185 rounded-tl-lg bg-es-placa/90 backdrop-blur-2xl backdrop-brightness-125"
   >
     <div class="flex h-full w-full flex-row items-center">
       <img class="h-3/4 w-1/6 object-contain p-8" src="{{leftTeam?.url}}" />
       <div class="flex h-1/2 w-2/6 flex-col justify-around">
-        <span class="font-replica ml-2 text-6xl text-white uppercase">{{leftTeam?.tricode}}</span>
+        <span class="font-replica ml-2 text-6xl text-es-texto uppercase">{{leftTeam?.tricode}}</span>
         <span class="font-replica text-postmatch-secondary ml-2 text-3xl uppercase"
           >{{ (leftTeam?.won ? TranslateKeys.Breakdown_Win : TranslateKeys.Breakdown_Loss) |
           translate }}</span
         >
       </div>
       <div class="w-2/6"></div>
-      <div class="font-foundry-extrabold w-1/6 pr-6 text-center text-[108px] text-white">
+      <div class="font-foundry-extrabold w-1/6 pr-6 text-center text-[108px] text-es-texto">
         {{leftTeam?.rounds?.won}}
       </div>
     </div>
   </div>
   <!-- Event Logo -->
   <div
-    class="mt-4.5 flex h-55 w-90 items-center bg-black/80 backdrop-blur-2xl backdrop-brightness-70"
+    class="mt-4.5 flex h-55 w-90 items-center bg-es-placa/80 backdrop-blur-2xl backdrop-brightness-125"
   >
     <img
       class="h-36 w-full object-contain"
@@ -30,15 +30,15 @@
   </div>
   <!-- Right Team -->
   <div
-    class="row-span-1 my-4.5 mr-10 h-55 w-185 rounded-tr-lg bg-black/90 backdrop-blur-2xl backdrop-brightness-30"
+    class="row-span-1 my-4.5 mr-10 h-55 w-185 rounded-tr-lg bg-es-placa/90 backdrop-blur-2xl backdrop-brightness-125"
   >
     <div class="flex h-full w-full flex-row items-center">
-      <div class="font-foundry-extrabold w-1/6 pl-6 text-center text-[108px] text-white">
+      <div class="font-foundry-extrabold w-1/6 pl-6 text-center text-[108px] text-es-texto">
         {{rightTeam?.rounds?.won}}
       </div>
       <div class="w-2/6"></div>
       <div class="flex h-1/2 w-2/6 flex-col items-end justify-around">
-        <span class="font-replica mr-2 text-6xl text-white uppercase">{{rightTeam?.tricode}}</span>
+        <span class="font-replica mr-2 text-6xl text-es-texto uppercase">{{rightTeam?.tricode}}</span>
         <span class="font-replica text-postmatch-secondary mr-2 text-3xl uppercase"
           >{{ (rightTeam?.won ? TranslateKeys.Breakdown_Win : TranslateKeys.Breakdown_Loss) |
           translate }}</span
@@ -56,7 +56,7 @@
     <div
       class="bg-postmatch-primary absolute bottom-0 left-0 flex h-14 w-57.5 items-center justify-center rounded-tr-lg rounded-bl-md"
     >
-      <span class="font-replica text-3xl text-white uppercase"
+      <span class="font-replica text-3xl text-es-sobre uppercase"
         >{{statsData?.metadata?.map?.name}}</span
       >
     </div>
@@ -120,11 +120,11 @@
   </div>
   <!-- Main Stats -->
   <div
-    class="absolute bottom-4.5 left-83.5 z-0 h-202 w-312.5 gap-3 bg-black/80 p-2 backdrop-blur-2xl backdrop-brightness-40"
+    class="absolute bottom-4.5 left-83.5 z-0 h-202 w-312.5 gap-3 bg-es-placa/80 p-2 backdrop-blur-2xl backdrop-brightness-125"
   >
     <div class="relative flex h-full w-full flex-row content-center justify-center">
       <div
-        class="font-foundry-extrabold mt-6 flex h-full w-4/10 flex-col text-right text-[6.875rem] leading-[1.4] text-white"
+        class="font-foundry-extrabold mt-6 flex h-full w-4/10 flex-col text-right text-[6.875rem] leading-[1.4] text-es-texto"
       >
         <div class="flex h-full w-9/10 flex-col items-end justify-start">
           <div>{{leftFirstKills}}</div>
@@ -134,7 +134,7 @@
         </div>
       </div>
       <div
-        class="font-replica mt-12 flex h-full w-2/10 flex-col gap-2 text-[1.75rem] text-white uppercase"
+        class="font-replica mt-12 flex h-full w-2/10 flex-col gap-2 text-[1.75rem] text-es-texto uppercase"
       >
         <div class="flex h-12/14 w-full flex-col items-center justify-start gap-8">
           <div class="flex flex-col items-center gap-4">
@@ -236,7 +236,7 @@
         </div>
       </div>
       <div
-        class="font-foundry-extrabold mt-6 flex h-full w-4/10 flex-col text-left text-[6.875rem] leading-[1.4] text-white"
+        class="font-foundry-extrabold mt-6 flex h-full w-4/10 flex-col text-left text-[6.875rem] leading-[1.4] text-es-texto"
       >
         <div
           class="text-postmatch-primary ml-12 flex h-12/14 w-full flex-col items-start justify-start"
@@ -306,21 +306,21 @@
       </g>
     </svg>
   </div>
-  <div class="absolute bottom-26 left-1/2 z-1 h-1.25 w-460 -translate-x-1/2 bg-white"></div>
+  <div class="absolute bottom-26 left-1/2 z-1 h-1.25 w-460 -translate-x-1/2 bg-es-texto"></div>
   <!-- Reasons -->
   <div class="absolute bottom-4 left-1/2 h-12/100 w-76/120 -translate-x-1/2 rounded-b-md">
     <div class="relative flex h-full w-full flex-col items-center justify-center gap-4.5">
       <div class="flex h-1/11 w-full flex-row items-center justify-around">
         @for (round of roundReasonValues(); track $index) {
-        <div class="vh-24 vw-24 font-replica text-center text-xs text-white">{{$index + 1}}</div>
+        <div class="vh-24 vw-24 font-replica text-center text-xs text-es-texto">{{$index + 1}}</div>
         }
-        <div class="vh-24 vw-24 font-replica text-center text-xs text-white">WIN</div>
+        <div class="vh-24 vw-24 font-replica text-center text-xs text-es-texto">WIN</div>
       </div>
       <div class="flex h-5/11 w-full flex-row items-center justify-around">
         @for (round of roundReasonValues(); track $index) {
         <span
           class="vh-24 vw-24 flex items-center justify-center"
-          [style.color]="round.winner === 1 ? 'var(--color-postmatch-primary)' : 'white'"
+          [style.color]="round.winner === 1 ? 'var(--color-postmatch-primary)' : '#05060F'"
         >
           @switch (round.reason) { @case ('defused') {
           <svg
@@ -405,7 +405,7 @@
   </div>
   <!-- Sponsor Block -->
   <div
-    class="absolute right-10 bottom-4.5 z-1 flex h-206 w-73.75 items-center justify-center rounded-br-md bg-[#111111]"
+    class="absolute right-10 bottom-4.5 z-1 flex h-206 w-73.75 items-center justify-center rounded-br-md bg-[#FFFFFF]"
   >
     @if(dataModel.sponsorInfo().sponsors.length > 0 && dataModel.sponsorInfo().enabled) { @for
     (sponsor of dataModel.sponsorInfo().sponsors; track $index) {

@@ -19,12 +19,12 @@
           />
         </clipPath>
         <filter [id]="'observed-shadow-' + uniqueId" x="-50%" y="-50%" width="300%" height="300%">
-          <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#E9D06D" flood-opacity="1" />
+          <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#FFB300" flood-opacity="1" />
         </filter>
         <mask [id]="'fade-mask-' + uniqueId">
           <linearGradient [id]="'fade-gradient-' + uniqueId" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="white" stop-opacity="1" />
-            <stop offset="100%" stop-color="white" stop-opacity="0" />
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
           </linearGradient>
           <rect
             x="0"
@@ -39,7 +39,7 @@
         id="Playercard_BG"
         data-name="Playercard BG"
         transform="translate(0 0.084)"
-        fill="rgba(18,25,33,0.91)"
+        fill="rgba(255, 255, 255,0.91)"
         [attr.mask]="!isAlive() ? 'url(#fade-mask-' + uniqueId + ')' : null"
       >
         <path
@@ -49,7 +49,7 @@
         <path
           d="M 21.28573608398438 1.916374206542969 L 2.026947021484375 20.31535339355469 L 2.000762939453125 87.91613006591797 L 310 87.89651489257812 L 310 1.957809448242188 L 21.28573608398438 1.916374206542969 M 20.48403930664062 -0.083740234375 L 312 -0.04190826416015625 L 312 89.89638519287109 L 0 89.916259765625 L 0.02728271484375 19.459716796875 L 20.48403930664062 -0.083740234375 Z"
           stroke="none"
-          [attr.fill]="isObserved() && player.isAlive ? '#EADEAE' : '#71787e'"
+          [attr.fill]="isObserved() && player.isAlive ? '#FFB300' : '#75767C'"
           [attr.filter]="
             isObserved() && player.isAlive ? 'url(#observed-shadow-' + uniqueId + ')' : null
           "
@@ -79,7 +79,7 @@
             y2="0.5"
             gradientUnits="objectBoundingBox"
           >
-            <stop offset="0" stop-color="#111922" stop-opacity="0" />
+            <stop offset="0" stop-color="#FFFFFF" stop-opacity="0" />
             <stop
               offset="1"
               [attr.stop-color]="
@@ -116,8 +116,8 @@
                 y2="0.5"
                 gradientUnits="objectBoundingBox"
               >
-                <stop offset="0" stop-color="#868686" stop-opacity="0.35" />
-                <stop offset="1" stop-color="#868686" stop-opacity="0" />
+                <stop offset="0" stop-color="#75767C" stop-opacity="0.35" />
+                <stop offset="1" stop-color="#75767C" stop-opacity="0" />
               </linearGradient>
             </defs>
             <path
@@ -154,8 +154,8 @@
             y2="0.5"
             gradientUnits="objectBoundingBox"
           >
-            <stop offset="0" stop-color="#951111" stop-opacity="0" />
-            <stop offset="1" stop-color="#951111" stop-opacity="0.698" />
+            <stop offset="0" stop-color="#0C15AE" stop-opacity="0" />
+            <stop offset="1" stop-color="#0C15AE" stop-opacity="0.698" />
           </linearGradient>
         </defs>
         <path
@@ -190,10 +190,10 @@
             y2="0.55"
             gradientUnits="objectBoundingBox"
           >
-            <stop offset="0" stop-color="#b69f58" stop-opacity="0.42" />
-            <stop offset="0.465" stop-color="#8c7f52" stop-opacity="0.078" />
-            <stop offset="0.814" stop-color="#8e8052" stop-opacity="0" />
-            <stop offset="1" stop-color="#b69f58" stop-opacity="0.42" />
+            <stop offset="0" stop-color="#FFB300" stop-opacity="0.42" />
+            <stop offset="0.465" stop-color="#FFB300" stop-opacity="0.078" />
+            <stop offset="0.814" stop-color="#FFB300" stop-opacity="0" />
+            <stop offset="1" stop-color="#FFB300" stop-opacity="0.42" />
           </linearGradient>
         </defs>
         <path
@@ -270,14 +270,14 @@
             "
           >
             <div
-              class="font-foundry-bold flex -translate-x-5 translate-y-0.5 transform flex-row items-center gap-14 text-[1.2em] text-white"
+              class="font-foundry-bold flex -translate-x-5 translate-y-0.5 transform flex-row items-center gap-14 text-[1.2em] text-es-texto"
               [class]="right() ? 'scale-x-[-1] transform' : ''"
             >
               <div class="flex flex-row items-center gap-1">
                 <p>{{ player.kills }}</p>
-                <p class="transform text-xs text-white/50">/</p>
+                <p class="transform text-xs text-es-texto/50">/</p>
                 <p>{{ player.deaths }}</p>
-                <p class="transform text-xs text-white/50">/</p>
+                <p class="transform text-xs text-es-texto/50">/</p>
                 <p>{{ player.assists }}</p>
               </div>
               <div
@@ -293,7 +293,7 @@
       </div>
 
       <div
-        class="font-foundry-bold vw-146 absolute top-2 z-20 flex flex-row items-end gap-1 truncate text-white"
+        class="font-foundry-bold vw-146 absolute top-2 z-20 flex flex-row items-end gap-1 truncate text-es-texto"
         [class.flex-row-reverse!]="right()"
         [class]="right() ? 'right-17' : 'left-17'"
       >
@@ -337,7 +337,7 @@
         @if (!dataModel.hideAuxiliary() && player.auxiliaryAvailable.health) {
           <div class="flex items-center">
             <p
-              class="font-foundry-extrabold vw-35 translate-y-[-10%] transform text-center text-[2vh] leading-none text-white"
+              class="font-foundry-extrabold vw-35 translate-y-[-10%] transform text-center text-[2vh] leading-none text-es-texto"
               [class]="right() ? 'mr-1' : 'ml-0.5'"
             >
               {{ player.health }}
@@ -355,12 +355,12 @@
     >
       @if (!dataModel.match().showAliveKDA && player.isAlive) {
         <img class="w-full object-contain" src="assets/misc/ValorantCredits.webp" />
-        <span class="font-foundry-bold text-center text-lg text-white">
+        <span class="font-foundry-bold text-center text-lg text-es-texto">
           {{ formatNumber(player.money) }}
         </span>
       } @else if (dataModel.match().showAliveKDA && player.isAlive) {
         <span
-          class="font-foundry-bold text-center text-white"
+          class="font-foundry-bold text-center text-es-texto"
           [class.text-md]="(player.kills + '/' + player.deaths + '/' + player.assists).length > 6"
           [class.text-lg]="(player.kills + '/' + player.deaths + '/' + player.assists).length <= 6"
         >
@@ -396,14 +396,14 @@
               offset="0"
               [attr.stop-color]="
                 !player.isAlive
-                  ? '#010204'
+                  ? '#FFFFFF'
                   : color() === 'defender'
                     ? 'var(--color-defender-healthbarAccent)'
                     : 'var(--color-attacker-healthbarAccent)'
               "
               [attr.stop-opacity]="!player.isAlive ? 0 : 1"
             />
-            <stop offset="1" [attr.stop-color]="!player.isAlive ? '#010204' : '#000000'" />
+            <stop offset="1" [attr.stop-color]="!player.isAlive ? '#FFFFFF' : '#FFFFFF'" />
           </linearGradient>
         </defs>
         <path
@@ -455,8 +455,8 @@
           y2="0.5"
           gradientUnits="objectBoundingBox"
         >
-          <stop offset="0" stop-color="#0E1317" stop-opacity="0.6" />
-          <stop offset="1" stop-color="#0E1317" stop-opacity="0" />
+          <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6" />
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
         </linearGradient>
       </defs>
       <g id="Healthbar_Border" data-name="Healthbar Border" transform="translate(0)" fill="none">
@@ -467,7 +467,7 @@
         <path
           d="M 254 2.000565528869629 L 2.001922607421875 2.070850372314453 L 2.000747680664062 4.137462139129639 C 1.998947143554688 4.219206809997559 1.977020263671875 5.609071254730225 2.455825805664062 6.795407772064209 C 2.67071533203125 7.327887535095215 2.890228271484375 7.766461372375488 3.076400756835938 8.101219177246094 L 254 8.073230743408203 L 254 2.000565528869629 M 256 7.62939453125e-06 L 256 10.07300758361816 L 1.982467651367188 10.10134124755859 C 1.982467651367188 10.10134124755859 1.267990112304688 9.196208000183105 0.601165771484375 7.54390811920166 C -0.065673828125 5.891641139984131 0.001922607421875 4.067374229431152 0.001922607421875 4.067374229431152 L 0.001922607421875 0.07140731811523438 L 256 7.62939453125e-06 Z"
           stroke="none"
-          [attr.fill]="!player.isAlive ? 'url(#border-gradient)' : '#111a23'"
+          [attr.fill]="!player.isAlive ? 'url(#border-gradient)' : '#FFFFFF'"
         />
       </g>
     </svg>
@@ -482,7 +482,7 @@
       animate.leave="animate-fade-out animate-duration-150"
     >
       <!-- White circle background -->
-      <div class="vw-32 vh-32 absolute rounded-full bg-white opacity-70"></div>
+      <div class="vw-32 vh-32 absolute rounded-full bg-es-texto opacity-70"></div>
       <!-- Spike icon with black filter -->
       <img
         class="vw-28 vh-28 relative top-0.5 z-10"

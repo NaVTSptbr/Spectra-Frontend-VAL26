@@ -22,35 +22,35 @@
             data-name="Path 150"
             d="M9773,253v5l3,3h5v2h-6l-4-4v-6Z"
             transform="translate(-9771 -132.996)"
-            fill="#ae2a2a"
+            fill="#0C15AE"
           />
           <path
             id="Path_151"
             data-name="Path 151"
             d="M2,0V5L5,8h5v2H4L0,6V0Z"
             transform="translate(10 0) rotate(90)"
-            fill="#ae2a2a"
+            fill="#0C15AE"
           />
           <path
             id="Path_152"
             data-name="Path 152"
             d="M2,0V5L5,8h5v2H4L0,6V0Z"
             transform="translate(900 10) rotate(180)"
-            fill="#ae2a2a"
+            fill="#0C15AE"
           />
           <path
             id="Path_153"
             data-name="Path 153"
             d="M2,0V5L5,8h5v2H4L0,6V0Z"
             transform="translate(890 130.005) rotate(-90)"
-            fill="#ae2a2a"
+            fill="#0C15AE"
           />
         </svg>
       </div>
-      <div class="flex h-27.5 w-215 flex-row gap-6 rounded-[0.4375rem] bg-black/60">
+      <div class="flex h-27.5 w-215 flex-row gap-6 rounded-[0.4375rem] bg-es-placa/60">
         @if (toastInfo().selectedTeam !== "none") {
           <div
-            class="flex w-27.5 shrink-0 items-center justify-center rounded-s-[0.4375rem] bg-[#1F1F1F]"
+            class="flex w-27.5 shrink-0 items-center justify-center rounded-s-[0.4375rem] bg-[#EEF0F8]"
           >
             <img
               [src]="
@@ -63,7 +63,7 @@
           </div>
         } @else if (toastInfo().selectedTeam === "none" && toastInfo().eventLogoEnabled) {
           <div
-            class="ml-auto flex w-27.5 shrink-0 items-center justify-center rounded-s-[0.4375rem] bg-[#161616]"
+            class="ml-auto flex w-27.5 shrink-0 items-center justify-center rounded-s-[0.4375rem] bg-[#FFFFFF]"
           >
             <img [src]="tournamentIconUrl()" class="vw-60 h-auto object-contain" />
           </div>
@@ -76,7 +76,7 @@
         >
           @if (toastInfo().title !== "") {
             <span
-              class="font-replica flex items-center justify-start text-3xl text-white"
+              class="font-replica flex items-center justify-start text-3xl text-es-texto"
               [class]="
                 toastInfo().selectedTeam === 'none'
                   ? toastInfo().eventLogoEnabled
@@ -91,7 +91,7 @@
             </span>
           }
           <span
-            class="font-replica flex items-center justify-start text-white"
+            class="font-replica flex items-center justify-start text-es-texto"
             [class]="
               (toastInfo().selectedTeam === 'none'
                 ? toastInfo().eventLogoEnabled
@@ -109,7 +109,7 @@
         </div>
         @if (toastInfo().eventLogoEnabled && toastInfo().selectedTeam !== "none") {
           <div
-            class="ml-auto flex w-27.5 shrink-0 items-center justify-center rounded-e-[0.4375rem] bg-[#161616]"
+            class="ml-auto flex w-27.5 shrink-0 items-center justify-center rounded-e-[0.4375rem] bg-[#FFFFFF]"
           >
             <img [src]="tournamentIconUrl()" class="vw-60 h-auto object-contain" />
           </div>

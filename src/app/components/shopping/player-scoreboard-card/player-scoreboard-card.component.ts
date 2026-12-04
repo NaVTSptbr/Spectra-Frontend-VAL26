@@ -35,7 +35,7 @@ export class PlayerScoreboardCardComponent {
   }
 
   getTeamColor(): string {
-    return this.color() === "attacker" ? "#ff4557" : "#21fec2";
+    return this.color() === "attacker" ? "#FFB300" : "#0C15AE";
   }
 
   formatNumber(number: number): string {

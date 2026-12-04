@@ -34,7 +34,7 @@
         <g filter="url(#filter2_ii_1_8)">
           <path
             d="M219.255 7H17C14.7909 7 13 8.79086 13 11V231C13 233.209 14.7909 235 17 235H1203C1205.21 235 1207 233.209 1207 231V35.3249C1207 33.1138 1205.21 31.3222 1203 31.3249L243.21 32.4976C241.982 32.4991 240.821 31.9364 240.062 30.9713L222.399 8.52631C221.64 7.56257 220.482 7 219.255 7Z"
-            fill="#151713"
+            fill="#FFFFFF"
           />
           <path
             d="M219.255 7H17C14.7909 7 13 8.79086 13 11V231C13 233.209 14.7909 235 17 235H1203C1205.21 235 1207 233.209 1207 231V35.3249C1207 33.1138 1205.21 31.3222 1203 31.3249L243.21 32.4976C241.982 32.4991 240.821 31.9364 240.062 30.9713L222.399 8.52631C221.64 7.56257 220.482 7 219.255 7Z"
@@ -165,21 +165,21 @@
     <div class="absolute bottom-3 left-8 flex flex-row gap-1">
       @for (player of listenInPlayers(); track player.fullName) {
         <div class="flex">
-          <div class="relative aspect-video h-43 w-57 overflow-hidden bg-black">
+          <div class="relative aspect-video h-43 w-57 overflow-hidden bg-es-placa">
             <app-listen-in-iframe
               [src]="getStream(player.fullName)"
               (connectedChange)="onConnectedChange(player.fullName, $event)"
               (loudness)="onLoudness(player.fullName, $event)"
             />
             <div
-              class="absolute bottom-0 h-14 w-full bg-linear-to-t from-white/15 to-transparent"
+              class="absolute bottom-0 h-14 w-full bg-linear-to-t from-es-texto/15 to-transparent"
             ></div>
             <div
-              class="pointer-events-none absolute inset-0 border-[3px] border-white transition-opacity duration-150"
+              class="pointer-events-none absolute inset-0 border-[3px] border-es-texto transition-opacity duration-150"
               [class.opacity-0]="!speaking().has(player.fullName)"
             ></div>
             <span
-              class="font-dincondensed-bold absolute inset-x-0 bottom-2 overflow-clip px-8 text-center text-2xl whitespace-nowrap text-white uppercase"
+              class="font-dincondensed-bold absolute inset-x-0 bottom-2 overflow-clip px-8 text-center text-2xl whitespace-nowrap text-es-texto uppercase"
             >
               {{ getDisplayName(player.fullName, player.name) }}
             </span>
@@ -193,7 +193,7 @@
         <img class="h-6 shrink-0 object-contain" [src]="teamUrl()" />
         <span
           #comms
-          class="font-replica min-w-0 flex-1 overflow-hidden whitespace-nowrap text-white"
+          class="font-replica min-w-0 flex-1 overflow-hidden whitespace-nowrap text-es-texto"
           >// {{ commsText() }}</span
         >
       </div>

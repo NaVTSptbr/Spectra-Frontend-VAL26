@@ -87,13 +87,13 @@
 /* Timeout square blinking animation */
 @keyframes timeout-blink {
   0% {
-    background-color: #6e7d84;
+    background-color: #75767C;
   }
   50% {
     background-color: transparent;
   }
   100% {
-    background-color: #6e7d84;
+    background-color: #75767C;
   }
 }
 

@@ -7,7 +7,7 @@
     class="bg-postmatch-primary absolute top-0 z-10 flex h-[56px] w-[128px] items-center justify-center"
     [class]="isRight ? 'right-0 rounded-bl-lg' : 'left-0 rounded-br-lg'"
   >
-    <span class="font-replica text-center text-3xl text-white"
+    <span class="font-replica text-center text-3xl text-es-sobre"
       >{{TranslateKeys.Breakdown_MVP | translate}}</span
     >
   </div>
@@ -17,8 +17,8 @@
     [class]="isRight ? 'items-end text-right pr-4' : 'items-start text-left pl-4'"
     [style.direction]="'ltr'"
   >
-    <span class="font-replica text-3xl text-white uppercase">{{player.agent.name}}</span>
-    <span class="font-replica text-5xl text-white uppercase">{{player.name}}</span>
+    <span class="font-replica text-3xl text-es-texto uppercase">{{player.agent.name}}</span>
+    <span class="font-replica text-5xl text-es-texto uppercase">{{player.name}}</span>
   </div>
   <!-- Agent Portrait -->
   <div class="relative z-0 col-span-1">
@@ -34,17 +34,17 @@
     [style.direction]="'ltr'"
   >
     <span
-      class="font-foundry-extrabold text-[3.5rem] text-white"
+      class="font-foundry-extrabold text-[3.5rem] text-es-texto"
       [class]="isRight ? 'ml-6' : 'mr-6'"
       >{{player.stats.kills}}/{{player.stats.deaths}}/{{player.stats.assists}}</span
     >
     <span
-      class="font-foundry-extrabold text-[3.5rem] text-white"
+      class="font-foundry-extrabold text-[3.5rem] text-es-texto"
       [class]="isRight ? 'ml-6' : 'mr-6'"
       >{{player.stats.acs}}</span
     >
     <span
-      class="font-foundry-extrabold text-[3.5rem] text-white"
+      class="font-foundry-extrabold text-[3.5rem] text-es-texto"
       [class]="isRight ? 'ml-6' : 'mr-6'"
       >{{player.stats.firstKills}}</span
     >

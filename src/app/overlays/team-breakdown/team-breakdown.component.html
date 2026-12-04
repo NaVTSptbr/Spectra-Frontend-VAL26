@@ -12,13 +12,13 @@
     >
       <!-- Team Info -->
       <div
-        class="row-span-1 rounded-tl-lg backdrop-blur-2xl backdrop-brightness-40"
-        [class]="hideBg ? 'bg-black/90' : 'bg-black/10'"
+        class="row-span-1 rounded-tl-lg backdrop-blur-2xl backdrop-brightness-125"
+        [class]="hideBg ? 'bg-es-placa/90' : 'bg-es-placa/75'"
       >
         <div class="flex h-full w-full flex-row items-center">
           <img class="h-3/4 w-1/6 object-contain p-8" src="{{ leftTeam?.url }}" />
           <div class="flex h-1/2 w-2/6 flex-col justify-around">
-            <span class="font-replica ml-2 text-6xl text-white uppercase">{{
+            <span class="font-replica ml-2 text-6xl text-es-texto uppercase">{{
               leftTeam?.tricode
             }}</span>
             <span class="font-replica text-postmatch-secondary ml-2 text-3xl uppercase">{{
@@ -27,7 +27,7 @@
             }}</span>
           </div>
           <div class="w-2/6"></div>
-          <div class="font-foundry-extrabold w-1/6 pr-6 text-center text-[108px] text-white">
+          <div class="font-foundry-extrabold w-1/6 pr-6 text-center text-[108px] text-es-texto">
             {{ leftTeam?.rounds?.won }}
           </div>
         </div>
@@ -91,12 +91,12 @@
       </div>
       <!-- MVP -->
       <div
-        class="absolute -z-10 mt-[230px] h-[320px] w-[740px] backdrop-blur-xl backdrop-brightness-90"
-        [class]="hideBg ? 'bg-black/70' : 'bg-black/30'"
+        class="absolute -z-10 mt-[230px] h-[320px] w-[740px] backdrop-blur-xl backdrop-brightness-125"
+        [class]="hideBg ? 'bg-es-placa/70' : 'bg-es-placa/30'"
       ></div>
       <app-mvp-player
         [player]="leftPlayers![0]"
-        class="row-span-2 bg-linear-to-t from-black to-black/0"
+        class="row-span-2 bg-linear-to-t from-es-placa to-es-placa/0"
       ></app-mvp-player>
       <!-- Spacer -->
       <div>
@@ -164,7 +164,7 @@
           <div
             class="bg-postmatch-primary absolute bottom-0 left-0 flex h-14 w-57.5 items-center justify-center rounded-tr-lg"
           >
-            <span class="font-replica text-3xl text-white uppercase">{{
+            <span class="font-replica text-3xl text-es-sobre uppercase">{{
               statsData?.metadata?.map?.name
             }}</span>
           </div>
@@ -174,7 +174,7 @@
           @for (i of numSequence(leftPlayers?.length || 0); track $index) {
             @if ($index > 0) {
               <app-regular-player
-                class="h-[121px] w-full bg-black"
+                class="h-[121px] w-full bg-es-placa"
                 [player]="leftPlayers![$index]"
               ></app-regular-player>
             }
@@ -189,17 +189,17 @@
     <!-- Middle Info Panel -->
     <div class="z-1 my-4.5 flex w-90 flex-col gap-2.5">
       <div
-        class="flex h-55 items-center backdrop-blur-2xl backdrop-brightness-70"
-        [class]="hideBg ? 'bg-black/80' : 'bg-black/30'"
+        class="flex h-55 items-center backdrop-blur-2xl backdrop-brightness-125"
+        [class]="hideBg ? 'bg-es-placa/80' : 'bg-es-placa/30'"
       >
         <img
           class="h-36 w-full object-contain"
           [src]="dataModel.tournamentInfo().logoUrl || 'assets/misc/icon.webp'"
         />
       </div>
-      <div class="flex h-203.5 flex-col items-center bg-[#161616] text-center">
+      <div class="flex h-203.5 flex-col items-center bg-[#FFFFFF] text-center">
         <div
-          class="font-replica my-14 flex flex-col items-center justify-center gap-10 text-center text-[1.75rem] text-white uppercase"
+          class="font-replica my-14 flex flex-col items-center justify-center gap-10 text-center text-[1.75rem] text-es-texto uppercase"
         >
           <span>KDA</span>
           <span>ACS</span>
@@ -209,7 +209,7 @@
           @for (i of numSequence(5); track $index) {
             @if ($index > 0) {
               <div
-                class="font-replica flex flex-col gap-3 text-center text-[1.375rem] text-white uppercase"
+                class="font-replica flex flex-col gap-3 text-center text-[1.375rem] text-es-texto uppercase"
               >
                 <span>KDA</span>
                 <span>ACS</span>
@@ -225,16 +225,16 @@
     >
       <!-- Team Info -->
       <div
-        class="row-span-1 rounded-tr-lg backdrop-blur-2xl backdrop-brightness-40"
-        [class]="hideBg ? 'bg-black/90' : 'bg-black/10'"
+        class="row-span-1 rounded-tr-lg backdrop-blur-2xl backdrop-brightness-125"
+        [class]="hideBg ? 'bg-es-placa/90' : 'bg-es-placa/75'"
       >
         <div class="flex h-full w-full flex-row items-center">
-          <div class="font-foundry-extrabold w-1/6 pl-6 text-center text-[108px] text-white">
+          <div class="font-foundry-extrabold w-1/6 pl-6 text-center text-[108px] text-es-texto">
             {{ rightTeam?.rounds?.won }}
           </div>
           <div class="w-2/6"></div>
           <div class="flex h-1/2 w-2/6 flex-col items-end justify-around">
-            <span class="font-replica mr-2 text-6xl text-white uppercase">{{
+            <span class="font-replica mr-2 text-6xl text-es-texto uppercase">{{
               rightTeam?.tricode
             }}</span>
             <span class="font-replica text-postmatch-secondary mr-2 text-3xl uppercase">{{
@@ -249,13 +249,13 @@
       <div></div>
       <!-- MVP -->
       <div
-        class="absolute -z-10 mt-[230px] h-[320px] w-[740px] bg-black/30 backdrop-blur-xl backdrop-brightness-90"
-        [class]="hideBg ? 'bg-black/70' : 'bg-black/30'"
+        class="absolute -z-10 mt-[230px] h-[320px] w-[740px] bg-es-placa/30 backdrop-blur-xl backdrop-brightness-125"
+        [class]="hideBg ? 'bg-es-placa/70' : 'bg-es-placa/30'"
       ></div>
       <app-mvp-player
         [player]="rightPlayers![0]"
         [isRight]="true"
-        class="row-span-2 bg-linear-to-t from-black to-black/0"
+        class="row-span-2 bg-linear-to-t from-es-placa to-es-placa/0"
       ></app-mvp-player>
       <!-- Spacer -->
       <div></div>
@@ -265,7 +265,7 @@
           @for (i of numSequence(rightPlayers?.length || 0); track $index) {
             @if ($index > 0) {
               <app-regular-player
-                class="h-[121px] w-full bg-black"
+                class="h-[121px] w-full bg-es-placa"
                 [player]="rightPlayers![$index]"
                 [isRight]="true"
               ></app-regular-player>
@@ -274,7 +274,7 @@
         </div>
         <!-- Sponsor area -->
         <div
-          class="relative flex h-[485px] w-[295px] items-center justify-center overflow-hidden rounded-br-lg bg-[#111111]"
+          class="relative flex h-[485px] w-[295px] items-center justify-center overflow-hidden rounded-br-lg bg-[#FFFFFF]"
         >
           @if (dataModel.sponsorInfo().enabled) {
             @for (sponsor of dataModel.sponsorInfo().sponsors; track $index) {

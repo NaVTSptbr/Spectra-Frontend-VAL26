@@ -12,9 +12,9 @@ button {
   box-sizing: border-box;
   max-height: 28px;
   border: 2px groove gray;
-  background-color: #0f1923d9;
+  background-color: #FFFFFFD9;
   padding: 4px;
-  color: white;
+  color: #05060F;
   cursor: pointer;
   font-family: Montserrat, Helvetica;
   font-size: 13.333px;

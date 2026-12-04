@@ -160,7 +160,7 @@
 .gradient-right-attacker,
 .gradient-left-defender,
 .gradient-right-defender {
-  background: rgba(15, 25, 35, 1);
+  background: rgba(255, 255, 255, 1);
 }
 
 /* Event logo should not be clipped or masked */

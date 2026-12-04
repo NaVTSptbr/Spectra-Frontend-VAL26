@@ -90,31 +90,42 @@
 @import "./animations.css";
 
 @theme static {
+
+  /* E-SERGIPANO 2026 · Circuito ES · Valorant — paleta oficial (cores/cores.css) */
+  --color-es-fundo: #eef0f8;
+  --color-es-fundo2: #ffffff;
+  --color-es-placa: #ffffff;
+  --color-es-texto: #05060f;
+  --color-es-texto2: rgba(5, 6, 15, 0.55);
+  --color-es-destaque: #0c15ae;
+  --color-es-sobre: #ffffff;
+  --color-es-linha: rgba(12, 21, 174, 0.15);
+  --color-es-luz: #ffb300;
   --color-pill: linear-gradient(
     90deg,
-    rgba(15, 25, 35, 0.85) 0%,
-    rgba(31.14, 37.75, 40.58, 0.85) 100%
+    rgba(255, 255, 255, 0.85) 0%,
+    rgba(238, 240, 248, 0.85) 100%
   );
-  --color-timer: #0f1923;
-  --color-background: #0f1923cc;
-  --color-credits-negative: #eadeae;
+  --color-timer: #FFFFFF;
+  --color-background: #FFFFFFCC;
+  --color-credits-negative: #0C15AE;
 
-  --color-defender-primary: #21fec5;
-  --color-defender-secondary: #61eab6;
-  --color-defender-healthbarAccent: #0f3f32;
-  --color-defender-shield: #61eab6;
-  --color-defender-scoreboard: #1ffec1;
-  --color-defender-roundReasons: #0b100f;
+  --color-defender-primary: #0C15AE;
+  --color-defender-secondary: #2A34D0;
+  --color-defender-healthbarAccent: #D3D5F2;
+  --color-defender-shield: #0C15AE;
+  --color-defender-scoreboard: #0C15AE;
+  --color-defender-roundReasons: #E4E6F7;
 
-  --color-attacker-primary: #fd4756;
-  --color-attacker-secondary: #ff4557;
-  --color-attacker-healthbarAccent: #3c0d11;
-  --color-attacker-shield: #ff838f;
-  --color-attacker-scoreboard: #ff1e31;
-  --color-attacker-roundReasons: #1d1414;
+  --color-attacker-primary: #FFB300;
+  --color-attacker-secondary: #FFC233;
+  --color-attacker-healthbarAccent: #FFEBC0;
+  --color-attacker-shield: #E6A100;
+  --color-attacker-scoreboard: #FFB300;
+  --color-attacker-roundReasons: #FFF4DA;
 
-  --color-postmatch-primary: #ae2a2a;
-  --color-postmatch-secondary: #ffd075;
+  --color-postmatch-primary: #0C15AE;
+  --color-postmatch-secondary: #FFB300;
 }
 
 /* Latin glyphs keep the brand fonts; CJK glyphs fall through to the Noto Sans variant for the active language */
@@ -221,8 +232,8 @@
 @utility pill-background {
   background: linear-gradient(
     90deg,
-    rgba(15, 25, 35, 0.85) 0%,
-    rgba(31.14, 37.75, 40.58, 0.85) 100%
+    rgba(255, 255, 255, 0.85) 0%,
+    rgba(238, 240, 248, 0.85) 100%
   );
 }
 
@@ -243,7 +254,7 @@ img {
 }
 
 html {
-  background-color: rgba(0, 0, 0, 0);
+  background-color: rgba(255, 255, 255, 0);
   display: flex;
   justify-content: center;
 }
@@ -259,20 +270,47 @@ body {
 }
 
 :root {
-  --color-timer-rgb: 15, 25, 35; /* matches --color-timer: #0f1923 */
-  --light: #ffffff;
-  --dark: #000000;
-  --less-dark: #0f0f0f;
-  --chat-msg: #dbdee1;
-  --cerise: #e52e5e;
-  --slate: #262626;
-  --blue-dodger: #24affe;
-  --tile-dark: #ffc700;
-  --tile-light: #fffbd3;
-  --grunge-slate: #262626;
+  --color-timer-rgb: 255, 255, 255; /* matches --color-timer: #FFFFFF */
+  --light: #05060F;
+  --dark: #FFFFFF;
+  --less-dark: #FFFFFF;
+  --chat-msg: #DBDCF3;
+  --cerise: #0C15AE;
+  --slate: #EEF0F8;
+  --blue-dodger: #0C15AE;
+  --tile-dark: #FFB300;
+  --tile-light: #FFB300;
+  --grunge-slate: #EEF0F8;
 }
 
 .marker-square {
   fill: yellow !important;
   opacity: 0.5 !important;
+}
+
+/* ===== E-SERGIPANO 2026 · tema claro =====
+   Ícones brancos do jogo (armas, habilidades, créditos, escudos, spike) passam a tinta (#05060F)
+   para aparecerem sobre as placas brancas. Só cor: forma e tamanho originais. */
+img[src*="assets/weapons/"],
+img[src*="assets/ability1/"],
+img[src*="assets/ability2/"],
+img[src*="assets/grenades/"],
+img[src*="assets/shields/"],
+img[src*="assets/roles/"],
+img[src*="/ultimates/"],
+img[src*="ValorantCreditsWhite"],
+img[src*="ValorantCredits.webp"],
+img[src*="ObserverEye"],
+img[src*="V_Logomark_White"],
+img[src*="roundWinReason/"] {
+  filter: brightness(0);
+}
+/* o original escurecia o branco para indicar "indisponível"; no claro usamos transparência */
+img.brightness-70[src] {
+  filter: brightness(0);
+  opacity: 0.45;
+}
+img.brightness-35[src] {
+  filter: brightness(0);
+  opacity: 0.25;
 }

@@ -1,7 +1,7 @@
 <div class="relative h-32 w-32">
   <!-- Background Circle -->
   <div
-    class="absolute top-1/2 left-1/2 h-9.75 w-9.75 -translate-x-1/2 -translate-y-1/2 transform rounded-full bg-[rgba(24,24,24,0.63)] opacity-40"
+    class="absolute top-1/2 left-1/2 h-9.75 w-9.75 -translate-x-1/2 -translate-y-1/2 transform rounded-full bg-[rgba(238,240,248,0.63)] opacity-40"
   ></div>
 
   <!-- Ultimate Ready Video Background -->
@@ -31,7 +31,7 @@
   >
     <defs>
       <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
-        <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="white" flood-opacity="1">
+        <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#FFB300" flood-opacity="1">
           <animate
             attributeName="stdDeviation"
             values="7;18;18;7"
@@ -51,7 +51,7 @@
         cx="64"
         cy="64"
         r="18"
-        stroke="white"
+        stroke="#FFB300"
         stroke-width="3"
         fill="none"
         filter="url(#glow)"
@@ -64,7 +64,7 @@
         <path
           [attr.d]="computePath(dash.angle)"
           [ngClass]="{ collected: dash.collected }"
-          [attr.stroke]="dash.collected ? '#fff' : 'rgba(163,163,163,0.5)'"
+          [attr.stroke]="dash.collected ? '#05060F' : 'rgba(5, 6, 15,0.5)'"
           stroke-width="3"
           fill="none"
           stroke-linecap="butt"

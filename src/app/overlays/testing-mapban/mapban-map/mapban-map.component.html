@@ -7,7 +7,7 @@
         class="animate-map-in h-full w-full object-cover"
       />
       <span
-        class="font-foundry-extrabold absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 transform text-3xl text-white uppercase"
+        class="font-foundry-extrabold absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 transform text-3xl text-es-sobre uppercase"
         >{{ map.name }}</span
       >
     } @else {
@@ -23,10 +23,10 @@
   </div>
   @if ((isPicked || isDecider) && sideIsPicked) {
     <div
-      class="absolute bottom-0 left-0 flex h-16 w-full items-center justify-center bg-[#AE2A2A]"
+      class="absolute bottom-0 left-0 flex h-16 w-full items-center justify-center bg-[#0C15AE]"
       [class.animate-side-picked]="playSidePicked"
     >
-      <span class="font-replica text-center text-lg leading-6 text-white uppercase"
+      <span class="font-replica text-center text-lg leading-6 text-es-sobre uppercase"
         >{{ teams[sidePickedBy!].tricode }} PICKS<br />{{
           map.pickedAttack ? "ATTACK" : "DEFENSE"
         }}</span

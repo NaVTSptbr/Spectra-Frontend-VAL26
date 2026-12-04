@@ -3,10 +3,10 @@
   "redirectUrl": "https://valospectra.com",
   "sponsorImageUrls": ["/assets/misc/logo.webp"],
   "sponsorImageRotateSpeed": 5000,
-  "attackerColorPrimary": "#fd4756",
-  "attackerColorSecondary": "#ff4557",
-  "attackerColorShieldCurrency": "#ff838f",
-  "defenderColorPrimary": "#21fec5",
-  "defenderColorSecondary": "#61eab6",
-  "defenderColorShieldCurrency": "#61eab6"
+  "attackerColorPrimary": "#FFB300",
+  "attackerColorSecondary": "#FFC233",
+  "attackerColorShieldCurrency": "#E6A100",
+  "defenderColorPrimary": "#0C15AE",
+  "defenderColorSecondary": "#2A34D0",
+  "defenderColorShieldCurrency": "#0C15AE"
 }
